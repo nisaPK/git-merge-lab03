@@ -7,3 +7,9 @@ lucy zebra
 mark fish
 
 cockatiel
+hen
+panda
+
+parrot
+bird
+
