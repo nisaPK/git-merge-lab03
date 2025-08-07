@@ -1,3 +1,7 @@
 moodeng hippo
 ava tiger
 noey bear
+
+labobo rabbit
+lucy zebra
+mark fish
